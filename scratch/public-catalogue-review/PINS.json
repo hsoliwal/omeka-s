@@ -1,0 +1,39 @@
+{
+  "base_commit": "0f2591b5a5e2f64ae204d283416d50eda53be306",
+  "files": [
+    {
+      "bytes": 26862,
+      "git_blob_sha1": "53f71596f471dcbfe5b687ae05eef082b6f29895",
+      "path": "application/src/Api/Representation/AbstractResourceEntityRepresentation.php",
+      "sha256": "b69d0f0ca0522dd74522ee89e771ead899024e9e67f989ecfeb89ea3ccd47abd"
+    },
+    {
+      "bytes": 4389,
+      "git_blob_sha1": "e2c4ffaa25fa1ba92707f7453ab3d45b5025ff13",
+      "path": "application/src/Api/Representation/ItemRepresentation.php",
+      "sha256": "1344469be3a4e84d9d33d1b52ba6ecaabdb973957949c494298e30a41a2de2c2"
+    },
+    {
+      "bytes": 6108,
+      "git_blob_sha1": "55071eb73a4d4849cb849b9994df89650b700dcb",
+      "path": "application/src/Api/Representation/ValueRepresentation.php",
+      "sha256": "c4204c038c61b1453699ef8101eae19218176f6064755b1b8e7d863ca3c605f2"
+    },
+    {
+      "bytes": 35147,
+      "git_blob_sha1": "94a9ed024d3859793618152ea559a168bbcbb5e2",
+      "path": "LICENSE",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "bytes": 4597,
+      "git_blob_sha1": "ce0e9ad3dd6e1eef56133cc956b0adcb13e09374",
+      "path": "README.md",
+      "sha256": "66bebea205d007bbdcdf3231b103038ca81c64236ecc2aced3f01bd883545ae7"
+    }
+  ],
+  "parent": "omeka/omeka-s",
+  "repo": "hsoliwal/omeka-s",
+  "runtime_qualified": false,
+  "source_imported": false
+}
