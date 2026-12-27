@@ -51,6 +51,16 @@ summary as evidence; remove the debug-only lines before review. A log line never
 Unresolved stubs HOLD, never fake success. Full rule: owner invariant SYNEXIA-LDD-1,
 sections 11 and 12, kept with the invariants above.
 
+<!-- MOP-M3-ROLES-AS-NEEDED-20261227 -->
+**MOP/M3 design roles, as needed.** For every code change, identify what contract
+callers depend on, what shared invariant or lifecycle needs enforcement, and
+what concrete behavior must run. Reuse an interface, an abstract base or a
+language-native equivalent only when it has that job. Record the roles reused,
+added or not needed. Do not generate empty layers, force inheritance onto
+helpers or data, or break existing contracts. Verify the selected roles and
+behavior with the existing recipe and gates.
+<!-- /MOP-M3-ROLES-AS-NEEDED-20261227 -->
+
 <!-- m3scale-mop-lock:begin -->
 ## M3Scale protocol for Machine-Oriented Programming
 
